@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' font-family='Arial' font-size='13'>
+<rect width='800' height='500' fill='white'/>
+<text x='400' y='28' text-anchor='middle' font-size='18'>Reversed input vs O(n^2)</text>
+<line x1='80' y1='440' x2='780' y2='440' stroke='#ddd'/>
+<text x='72' y='444' text-anchor='end'>0</text>
+<text x='80' y='460' text-anchor='middle'>0</text>
+<line x1='80' y1='362' x2='780' y2='362' stroke='#ddd'/>
+<text x='72' y='366' text-anchor='end'>8.06101</text>
+<text x='220' y='460' text-anchor='middle'>1000</text>
+<line x1='80' y1='284' x2='780' y2='284' stroke='#ddd'/>
+<text x='72' y='288' text-anchor='end'>16.122</text>
+<text x='360' y='460' text-anchor='middle'>2000</text>
+<line x1='80' y1='206' x2='780' y2='206' stroke='#ddd'/>
+<text x='72' y='210' text-anchor='end'>24.183</text>
+<text x='500' y='460' text-anchor='middle'>3000</text>
+<line x1='80' y1='128' x2='780' y2='128' stroke='#ddd'/>
+<text x='72' y='132' text-anchor='end'>32.244</text>
+<text x='640' y='460' text-anchor='middle'>4000</text>
+<line x1='80' y1='50' x2='780' y2='50' stroke='#ddd'/>
+<text x='72' y='54' text-anchor='end'>40.305</text>
+<text x='780' y='460' text-anchor='middle'>5000</text>
+<text x='400' y='485' text-anchor='middle'>n (input size)</text>
+<text x='18' y='250' text-anchor='middle' transform='rotate(-90 18 250)'>time (ms)</text>
+<polyline fill='none' stroke-width='2.5' stroke='red' points='94,439.725 150,435.547 220,415.457 360,376.676 500,272.779 640,194.573 780,50 '/>
+<text x='95' y='68' fill='red'>measured (reversed)</text>
+<polyline fill='none' stroke-width='2.5' stroke='gray' points='94,439.844 150,436.1 220,424.4 360,377.6 500,299.6 640,190.4 780,50 '/>
+<text x='95' y='86' fill='gray'>c*n^2</text>
+</svg>

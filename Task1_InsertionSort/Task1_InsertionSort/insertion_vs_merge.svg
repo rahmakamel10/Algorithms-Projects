@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' font-family='Arial' font-size='13'>
+<rect width='800' height='500' fill='white'/>
+<text x='400' y='28' text-anchor='middle' font-size='18'>Insertion sort vs Merge sort (random input)</text>
+<line x1='80' y1='440' x2='780' y2='440' stroke='#ddd'/>
+<text x='72' y='444' text-anchor='end'>0</text>
+<text x='80' y='460' text-anchor='middle'>0</text>
+<line x1='80' y1='362' x2='780' y2='362' stroke='#ddd'/>
+<text x='72' y='366' text-anchor='end'>4.01534</text>
+<text x='220' y='460' text-anchor='middle'>1000</text>
+<line x1='80' y1='284' x2='780' y2='284' stroke='#ddd'/>
+<text x='72' y='288' text-anchor='end'>8.03068</text>
+<text x='360' y='460' text-anchor='middle'>2000</text>
+<line x1='80' y1='206' x2='780' y2='206' stroke='#ddd'/>
+<text x='72' y='210' text-anchor='end'>12.046</text>
+<text x='500' y='460' text-anchor='middle'>3000</text>
+<line x1='80' y1='128' x2='780' y2='128' stroke='#ddd'/>
+<text x='72' y='132' text-anchor='end'>16.0614</text>
+<text x='640' y='460' text-anchor='middle'>4000</text>
+<line x1='80' y1='50' x2='780' y2='50' stroke='#ddd'/>
+<text x='72' y='54' text-anchor='end'>20.0767</text>
+<text x='780' y='460' text-anchor='middle'>5000</text>
+<text x='400' y='485' text-anchor='middle'>n (input size)</text>
+<text x='18' y='250' text-anchor='middle' transform='rotate(-90 18 250)'>time (ms)</text>
+<polyline fill='none' stroke-width='2.5' stroke='blue' points='94,439.768 150,435.576 220,423.695 360,371.74 500,292.471 640,185.845 780,50 '/>
+<text x='95' y='68' fill='blue'>insertion</text>
+<polyline fill='none' stroke-width='2.5' stroke='orange' points='94,439.63 150,437.804 220,435.278 360,429.304 500,424.184 640,418.318 780,412.154 '/>
+<text x='95' y='86' fill='orange'>merge</text>
+</svg>

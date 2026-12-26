@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' font-family='Arial' font-size='13'>
+<rect width='800' height='500' fill='white'/>
+<text x='400' y='28' text-anchor='middle' font-size='18'>Sorted input vs O(n)</text>
+<line x1='80' y1='440' x2='780' y2='440' stroke='#ddd'/>
+<text x='72' y='444' text-anchor='end'>0</text>
+<text x='80' y='460' text-anchor='middle'>0</text>
+<line x1='80' y1='362' x2='780' y2='362' stroke='#ddd'/>
+<text x='72' y='366' text-anchor='end'>0.00417919</text>
+<text x='220' y='460' text-anchor='middle'>1000</text>
+<line x1='80' y1='284' x2='780' y2='284' stroke='#ddd'/>
+<text x='72' y='288' text-anchor='end'>0.00835838</text>
+<text x='360' y='460' text-anchor='middle'>2000</text>
+<line x1='80' y1='206' x2='780' y2='206' stroke='#ddd'/>
+<text x='72' y='210' text-anchor='end'>0.0125376</text>
+<text x='500' y='460' text-anchor='middle'>3000</text>
+<line x1='80' y1='128' x2='780' y2='128' stroke='#ddd'/>
+<text x='72' y='132' text-anchor='end'>0.0167168</text>
+<text x='640' y='460' text-anchor='middle'>4000</text>
+<line x1='80' y1='50' x2='780' y2='50' stroke='#ddd'/>
+<text x='72' y='54' text-anchor='end'>0.0208959</text>
+<text x='780' y='460' text-anchor='middle'>5000</text>
+<text x='400' y='485' text-anchor='middle'>n (input size)</text>
+<text x='18' y='250' text-anchor='middle' transform='rotate(-90 18 250)'>time (ms)</text>
+<polyline fill='none' stroke-width='2.5' stroke='green' points='94,431.139 150,396.563 220,336.122 360,275.041 500,215.45 640,144.252 780,50 '/>
+<text x='95' y='68' fill='green'>measured (sorted)</text>
+<polyline fill='none' stroke-width='2.5' stroke='gray' points='94,432.2 150,401 220,362 360,284 500,206 640,128 780,50 '/>
+<text x='95' y='86' fill='gray'>c*n</text>
+</svg>

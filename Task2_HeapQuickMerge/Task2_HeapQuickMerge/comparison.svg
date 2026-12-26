@@ -1,0 +1,30 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' font-family='Arial' font-size='13'>
+<rect width='800' height='500' fill='white'/>
+<text x='400' y='28' text-anchor='middle' font-size='18'>Heap vs Quick vs Merge (random data)</text>
+<line x1='80' y1='440' x2='780' y2='440' stroke='#ddd'/>
+<text x='72' y='444' text-anchor='end'>0</text>
+<text x='80' y='460' text-anchor='middle'>0</text>
+<line x1='80' y1='362' x2='780' y2='362' stroke='#ddd'/>
+<text x='72' y='366' text-anchor='end'>374.576</text>
+<text x='220' y='460' text-anchor='middle'>800000</text>
+<line x1='80' y1='284' x2='780' y2='284' stroke='#ddd'/>
+<text x='72' y='288' text-anchor='end'>749.151</text>
+<text x='360' y='460' text-anchor='middle'>1600000</text>
+<line x1='80' y1='206' x2='780' y2='206' stroke='#ddd'/>
+<text x='72' y='210' text-anchor='end'>1123.73</text>
+<text x='500' y='460' text-anchor='middle'>2400000</text>
+<line x1='80' y1='128' x2='780' y2='128' stroke='#ddd'/>
+<text x='72' y='132' text-anchor='end'>1498.3</text>
+<text x='640' y='460' text-anchor='middle'>3200000</text>
+<line x1='80' y1='50' x2='780' y2='50' stroke='#ddd'/>
+<text x='72' y='54' text-anchor='end'>1872.88</text>
+<text x='780' y='460' text-anchor='middle'>4000000</text>
+<text x='400' y='485' text-anchor='middle'>n (input size)</text>
+<text x='18' y='250' text-anchor='middle' transform='rotate(-90 18 250)'>time (ms)</text>
+<polyline fill='none' stroke-width='2.5' stroke='red' points='81.75,439.413 97.5,433.261 167.5,405.353 255,364.309 430,230.874 780,50 '/>
+<text x='95' y='68' fill='red'>Heap sort</text>
+<polyline fill='none' stroke-width='2.5' stroke='blue' points='81.75,439.649 97.5,436.742 167.5,421.507 255,402.045 430,352.301 780,276.744 '/>
+<text x='95' y='86' fill='blue'>Quick sort</text>
+<polyline fill='none' stroke-width='2.5' stroke='green' points='81.75,439.131 97.5,432.193 167.5,395.42 255,351.116 430,235.459 780,52.0808 '/>
+<text x='95' y='104' fill='green'>Merge sort</text>
+</svg>
